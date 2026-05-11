@@ -1,0 +1,27 @@
+# ZeroTier identity (contains the node's secret key)
+zerotier-data/
+/var/lib/zerotier-one/
+
+# SSH keys - private keys, authorized_keys, known_hosts
+ssh/
+!ssh/README.md
+
+# Docker volume data
+data/
+
+# Environment files (could contain network IDs, keys)
+.env
+.env.local
+*.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
